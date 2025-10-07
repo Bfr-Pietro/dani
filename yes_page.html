@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aeeee!</title>
+    <link rel="stylesheet" href="./yes_style.css">
+</head>
+<body>
+    <div class="container">
+        <h1 class="header_text">Valeuu. Me dê uma resposta pfv</h1>
+    </div>
+    <button onclick="sendMessage()">Enviar uma resposta</button>
+    <script>
+        function sendMessage() {
+            var phoneNumber = "5515997672075"; // Substitua pelo número desejado
+            var message = "Envie uma resposta ou me procure pela escola :)";
+            var whatsappURL = `https://wa.me/${phoneNumber}?text=${encodeURIComponent(message)}`;
+            window.open(whatsappURL, "_blank");
+        }
+    </script>
+</body>
+</html>
